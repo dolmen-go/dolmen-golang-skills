@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "go-doc-src",
-      "source": ".",
+      "source": "./",
       "strict": false,
       "skills": ["./skills/go-doc-src"],
       "description": "Fetch the source of a Go symbol not yet in context via `go doc -src`, instead of guessing from its name or hunting for the file.",
@@ -24,7 +24,7 @@
     },
     {
       "name": "goeval",
-      "source": ".",
+      "source": "./",
       "strict": false,
       "skills": ["./skills/goeval"],
       "description": "Script in Go instead of Python: run throwaway programs (bulk file edits, YAML/JSON parsing, API probes) with goeval, no module or boilerplate needed.",
