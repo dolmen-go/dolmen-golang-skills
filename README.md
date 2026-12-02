@@ -9,10 +9,13 @@ wouldn't otherwise reach for.
 
 ### [go-doc-src](./skills/go-doc-src/SKILL.md)
 
-Fetch the source of a Go symbol that isn't already in context — a function,
-type, method, const, or var in another package, a dependency, or the standard
-library — using `go doc -src` instead of guessing from the name or hunting
-down the file by hand.
+Read Go code that isn't already in context — a function, type, method,
+const, or var in another package, a dependency, or the standard library —
+with `go doc` / `go doc -src` instead of guessing from the name or digging
+through the module cache with `grep`/`sed`. It covers a type's API (methods
+and fields), a symbol's implementation, and turning a stack-trace frame such
+as `net/http.(*Client).do` into a lookup, so the agent reaches for it
+mid-task, while debugging, and not only when asked "how does X work?".
 
 It also covers a `go doc` pitfall: lower-case letters in a lookup match
 either case, so a lookup can silently return a different symbol than the one
